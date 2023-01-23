@@ -10,3 +10,4 @@
 4. Arrange your workspace:[Mac dock](https://support.apple.com/guide/mac-help/open-apps-from-the-dock-mh35859/mac) + [Windows shortcuts](https://support.microsoft.com/en-us/office/create-a-desktop-shortcut-for-an-office-program-or-file-9a8df64b-cd87-4700-95cc-4bc3e2a962da#:~:text=a%20desktop%20shortcut.-,Right%2Dclick%20the%20program%20name%20or%20tile%2C%20and%20then%20select,program%20appears%20on%20your%20desktop.) and [bookmarks in chrome](https://support.google.com/chrome/answer/188842?hl=en&co=GENIE.Platform%3DDesktop)
 
 ##### Thursday January 26
+* intro to networking
