@@ -16,7 +16,8 @@
 * Intro to < HTML > - txt + image
 
 ##### Assignment
-https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340
+* Reading - [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021.
+* use HTML and any CSS you know or research to create a response to the reading. Post a screenshot of your website and a screenshot of the code to any live space on the web. Come to class prepared to discuss your responses. 
 
 ##### student work
 * rebecca - [my great site](http://www.google.com)
