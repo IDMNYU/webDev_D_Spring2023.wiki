@@ -6,7 +6,7 @@
 
 
 ##### Thursday February 2
-
+* Semantic HTML day
 
 ##### Assignment for Tuesday
 * Reading:  
