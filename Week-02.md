@@ -6,7 +6,7 @@
 * Get your github pages site up and running. 
 * accept the invitation to collaborate and then post a link to your week 01 homework here.
 ##### Harvey Responses
-* [Lemon's Response](https://github.com/Lefie/lemon.github.io/blob/main/repsonse1.html)
+* [Lemon's Response](https://github.com/Lefie/lemon.github.io)
 
 ##### Thursday February 2
 * Semantic HTML day
