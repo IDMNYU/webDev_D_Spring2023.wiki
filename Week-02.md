@@ -12,6 +12,7 @@
 * [Sarva's Response](https://sarvakom.github.io/)
 * [Jeeho's Response](https://jeehokim0602.github.io/)
 * [Henry's Response](https://hpo2004.github.io/)
+* [Tom's Response](https://tomolina.github.io/)
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
 * [Wenzhe's Response](https://zwzniubi.github.io/)
 ##### Thursday February 2
