@@ -10,6 +10,7 @@
 * [Esme's Response](https://github.com/esmeraldahan/esmeraldahan.github.io/blob/master/wk01/index.html)
 * [Kevin(Shinkyum)'s Response](https://kevinrhokr.github.io/)
 * [Sarva's Response](https://sarvakom.github.io/)
+* [Jeeho's Response](https://jeehokim0602.github.io/)
 ##### Thursday February 2
 * Semantic HTML day
 
