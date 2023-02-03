@@ -6,7 +6,7 @@
 * Get your github pages site up and running. 
 * accept the invitation to collaborate and then post a link to your week 01 homework here.
 ##### Harvey Responses
-* [Lemon's Response](https://lefie.github.io./response1.html)
+* [Lemon's Response](https://lefie.github.io./responses/response1.html)
 * [Esme's Response](https://esmeraldahan.github.io/wk01/index.html)
 * [Kevin(Shinkyum)'s Response](https://kevinrhokr.github.io/)
 * [Sarva's Response](https://sarvakom.github.io/)
