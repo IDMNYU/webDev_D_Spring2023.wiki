@@ -16,6 +16,7 @@
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
 * [Wenzhe's Response](https://zwzniubi.github.io/)
 * [Franklin's Response](https://github.com/pdbsy/webDev.git.io/blob/main/Franklin's%20respond.html)
+* [Maddy's Response](https://github.com/maddyscope/maddyscope.github.io/blob/main/index.html)
 ##### Thursday February 2
 * Semantic HTML day
 
