@@ -10,7 +10,7 @@
 * Tom
 * Said
 * Minh
-* Henry
+* [Henry](https://hpo2004.github.io/)
 * [Kevin](https://kevinrhokr.github.io/)
 * [Lemon](https://lefie.github.io./)
 * Anshula
