@@ -1,7 +1,7 @@
 ##### Class participants: 
 * rebecca [my site!](http://rebleo.github.io)
 * Patricia
-* Julien (https://julien-bchr.github.io)
+* [Julien](https://julien-bchr.github.io)
 * Francisco
 * Esme
 * [Jeeho](https://jeehokim0602.github.io/)
