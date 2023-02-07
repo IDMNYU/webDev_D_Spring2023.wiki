@@ -1,9 +1,9 @@
 ##### Tuesday February 7
 * Discuss Bush reading response sites
+* Review Github + Github Pages
 * More Box model
 
 ##### Thursday February 9
-* Review Github + Github Pages
 * Intro to CSS
 * Intro to Ways of Seeing
 
