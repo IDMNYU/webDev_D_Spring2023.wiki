@@ -5,7 +5,7 @@
 * Francisco
 * Esme
 * [Jeeho](https://jeehokim0602.github.io/)
-* [Sarva] (https://sarvakom.github.io/)
+* [Sarva](https://sarvakom.github.io/)
 * Fraser
 * Tom
 * Said
