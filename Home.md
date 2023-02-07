@@ -1,4 +1,5 @@
 ##### Class participants: 
+* rebecca [my site!](http://rebleo.github.io)
 * Patricia
 * Julien
 * Francisco
@@ -10,7 +11,7 @@
 * Said
 * Minh
 * Henry
-* [Kevin](https://kevinrhokr.github.io/)
+* Kevin
 * Lemon
 * Anshula
 * Maddy
