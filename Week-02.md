@@ -15,7 +15,7 @@
 * [Tom's Response](https://tomolina.github.io/)
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
 * [Wenzhe's Response](https://zwzniubi.github.io/)
-* [Franklin's Response](https://github.com/pdbsy/webDev.git.io/blob/main/Franklin's%20respond.html)
+* [Franklin's Response](https://pdbsy.github.io/Franklin's%20respond.html)
 * [Maddy's Response](https://github.com/maddyscope/maddyscope.github.io/blob/main/index.html)
 ##### Thursday February 2
 * Semantic HTML day
@@ -30,3 +30,4 @@
 * [Lemon's Response](https://lefie.github.io./responses/response2.html)
 * [Julien's Response](https://github.com/julien-bchr/julien-bchr.github.io/blob/main/Bush.html)
 * [Kevin's Response](https://kevinrhokr.github.io/page2.html)
+*[Franklin's Response](https://pdbsy.github.io/Franklin's%20respond.html)
