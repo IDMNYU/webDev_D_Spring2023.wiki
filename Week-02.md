@@ -32,4 +32,4 @@
 * [Kevin's Response](https://kevinrhokr.github.io/page2.html)
 *[Franklin's Response](https://pdbsy.github.io/Franklin's%20respond.html)
 * [Sarva's Response](https://sarvakom.github.io/)
-* [Jeeho's Response] (https://jeehokim0602.github.io/index%20(3).html)
+* [Jeeho's Response](https://jeehokim0602.github.io/index%20(3).html)
