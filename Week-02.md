@@ -34,7 +34,7 @@
 * [Franklin's Response](https://pdbsy.github.io/Franklin's%20respond.html)
 * [Sarva's Response](https://sarvakom.github.io/response2.html)
 * [Jeeho's Response](https://jeehokim0602.github.io/index%20(3).html)
-* [Maddy's Response](https://github.com/maddyscope.github.io/reading2.html)
+* [Maddy's Response](https://maddyscope.github.io/reading2.html)
 * [Esme's Response](https://esmeraldahan.github.io/index.html)
 * [Tom's Response](https://tomolina.github.io)
 * [Henry's Response](https://hpo2004.github.io)
