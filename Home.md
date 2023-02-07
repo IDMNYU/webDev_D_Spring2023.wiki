@@ -4,7 +4,7 @@
 * Julien
 * Francisco
 * Esme
-* Jeeho
+* Jeeho(https://jeehokim0602.github.io/)
 * Sarva 
 * Fraser
 * Tom
