@@ -12,7 +12,7 @@
 * Minh
 * Henry
 * [Kevin](https://kevinrhokr.github.io/)
-* Lemon
+* [Lemon](https://lefie.github.io./)
 * Anshula
 * Maddy
 * Tianbo
