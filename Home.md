@@ -1,2 +1,18 @@
-Welcome to the webDev_D_Spring2023 wiki!
-Class participants: 
+##### Class participants: 
+* Patricia
+* Julien
+* Francisco
+* Esme
+* Jeeho
+* Sarva 
+* Fraser
+* Tom
+* Said
+* Minh
+* Henry
+* Kevin
+* Lemon
+* Anshula
+* Maddy
+* Tianbo
+* Wenzhe
