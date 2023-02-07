@@ -11,7 +11,7 @@
 * Said
 * Minh
 * Henry
-* Kevin
+* [Kevin](https://kevinrhokr.github.io/)
 * Lemon
 * Anshula
 * Maddy
