@@ -29,4 +29,4 @@
 ##### Bush readings
 * [Lemon's Response](https://lefie.github.io./responses/response2.html)
 * [Julien's Response](https://github.com/julien-bchr/julien-bchr.github.io/blob/main/Bush.html)
-* [Kevin's Response] (https://kevinrhokr.github.io/page2.html)
+* [Kevin's Response](https://kevinrhokr.github.io/page2.html)
