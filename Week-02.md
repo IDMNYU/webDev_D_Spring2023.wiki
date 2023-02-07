@@ -38,3 +38,4 @@
 * [Esme's Response](https://esmeraldahan.github.io/index.html)
 * [Tom's Response](https://tomolina.github.io)
 * [Henry's Response](https://hpo2004.github.io)
+* [Wenzhe's Response](https://zwzniubi.github.io/homework2.html)
