@@ -1,6 +1,5 @@
-#### Tuesday Feb 21
-* discuss personal effects response sites
-* responsive grids
+#### Tuesday Feb 28
 
 
-#### Thursday Feb 23
+
+#### Thursday March 2
