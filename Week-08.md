@@ -2,4 +2,4 @@
 
 
 #### Thursday March 9
-* We will not meet irl
+* No class
