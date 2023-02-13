@@ -14,6 +14,6 @@
 * [Kevin](https://kevinrhokr.github.io/)
 * [Lemon](https://lefie.github.io./)
 * Anshula
-* Maddy
+* [Maddy](https://maddyscope.github.io/)
 * Tianbo
 * [Wenzhe](https://zwzniubi.github.io/)
