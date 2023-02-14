@@ -25,3 +25,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * [Henry's Response](https://hpo2004.github.io/john-berger.html)
 * [Maddy's Response](https://maddyscope.github.io/reading3.html)
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
+* [Esme's Response} (https://esmeraldahan.github.io/wk03/index.html)
