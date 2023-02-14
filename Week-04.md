@@ -12,5 +12,12 @@
 * Group Annotate - Personal Effects - Solmaz Sharif
 * intro to Responsive CSS
 
-##### Assignemnt for Tuesday
+##### Assignment #3 for Tuesday
+* Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
+* Your site must include: - 
+  * at least three HTML pages
+  * external css styling
+  * padding(), margin(), border()
+  * the viewport meta tag
+  * flex display
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
