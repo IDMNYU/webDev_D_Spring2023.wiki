@@ -1,6 +1,7 @@
 #### Tuesday Feb 14
 * Discuss Ways of Seeing Response sites
-* CSS Positioning
+* CSS Positioning Studio!
+  * with a partner create a WoS inspired website using this [MDN tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning)
 
 ##### Assignment for Thursday:
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
