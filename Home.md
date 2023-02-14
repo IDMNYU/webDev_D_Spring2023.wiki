@@ -3,7 +3,7 @@
 * Patricia
 * [Julien](https://julien-bchr.github.io)
 * Francisco
-* Esme
+* [Esme](https://esmeraldahan.github.io/)
 * [Jeeho](https://jeehokim0602.github.io/)
 * [Sarva](https://sarvakom.github.io/)
 * Fraser
