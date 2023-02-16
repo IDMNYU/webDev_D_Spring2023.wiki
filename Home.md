@@ -13,6 +13,6 @@
 * [Kevin](https://kevinrhokr.github.io/)
 * [Lemon](https://lefie.github.io./)
 * Anshula
-* [Maddy](https://maddyscope.github.io/)
+* [Maddy](https://maddyscope.github.io/classweb.html)
 * Tianbo
 * [Wenzhe](https://zwzniubi.github.io/)
