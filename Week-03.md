@@ -26,3 +26,5 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * [Maddy's Response](https://maddyscope.github.io/reading3.html)
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
 * [Esme's Response](https://esmeraldahan.github.io/wk03/index.html)
+* [Franklin's Response](https://pdbsy.github.io/week03/week3.html)
+(https://github.com/pdbsy/pdbsy.gitHub.io/tree/main/week03)/week3.html)
