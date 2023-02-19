@@ -7,7 +7,7 @@
 * [Sarva](https://sarvakom.github.io/)
 * Fraser
 * Tom
-* Said
+* [Said](https://saidnassif03.github.io/)
 * Minh
 * [Henry](https://hpo2004.github.io/)
 * [Kevin](https://kevinrhokr.github.io/)
