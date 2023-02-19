@@ -17,7 +17,7 @@
 * [Fraser's Response](https://fraser-lintott-nyu.github.io/)
 * [Wenzhe's Response](https://zwzniubi.github.io/)
 * [Maddy's Response](https://github.com/maddyscope/maddyscope.github.io/blob/main/index.html)
-* [Said's Response](https://saidnassif03.github.io/week02/)
+* [Said's Response](https://saidnassif03.github.io/week01/)
 ##### Thursday February 2
 * Semantic HTML day
 
@@ -38,6 +38,6 @@
 * [Maddy's Response](https://maddyscope.github.io/reading2.html)
 * [Esme's Response](https://esmeraldahan.github.io/index.html)
 * [Tom's Response](https://tomolina.github.io/Assignment-2/bush_index.html)
-* [Said's Response](file:///Users/saidnassif/Desktop/Web_Directory/dido.html/bush.html)
+* [Said's Response](https://saidnassif03.github.io/week02/)
 * [Henry's Response](https://hpo2004.github.io)
 * [Wenzhe's Response](https://zwzniubi.github.io/homework2.html)
