@@ -11,8 +11,7 @@
   * the viewport meta tag
   * flex display
 * Do this code exercise - [Flexbox Froggy](https://flexboxfroggy.com/)
-* discuss personal effects response sites
-* responsive grids
-
 
 #### Thursday Feb 23
+* discuss personal effects response sites
+* responsive grids
