@@ -1,2 +1,5 @@
+#### Tuesday March 28
+* net.art studio?
 
-#### Tuesday 
+#### Thursday March 30
+* net.art studio?
