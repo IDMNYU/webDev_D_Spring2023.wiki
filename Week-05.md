@@ -5,7 +5,7 @@
 ##### Assignment #3 for Tuesday 28
 * Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
 * Your site must include: - 
- * Design plan including wire frame
+  * Design plan including wire frame
   * at least three HTML pages
   * external css styling
   * padding(), margin(), border()
