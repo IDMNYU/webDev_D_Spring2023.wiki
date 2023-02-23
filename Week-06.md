@@ -1,4 +1,4 @@
-#### Tuesday Feb 28
+#### Tuesday Feb 28 - Assignment #3 DUE
 * Discuss Sharif response sites:
 * CSS Grids
 
