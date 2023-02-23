@@ -1,4 +1,4 @@
-#### Tuesday March 7
+#### Tuesday March 7 - Assignment #4 DUE
 * Discuss animation sites
 
 
