@@ -16,3 +16,6 @@
 #### Thursday Feb 23
 * Personal Effects response site pair programming studio
 * responsive grids
+
+Partners
+* Kevin & Jeeho
