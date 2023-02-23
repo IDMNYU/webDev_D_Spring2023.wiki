@@ -3,7 +3,7 @@
 * intro to Responsive CSS
 
 ##### Assignment #3 for Tuesday 28
-* Pair programming #1 Using Flex Display create an interactive response to the Sharif reading.
+* Pair programming #1 Using [Flex Display](https://developer.mozilla.org/en-US/docs/Web/CSS/flex) create an interactive response to the Sharif reading.
 * Your site must include: - 
   * Design plan including wire frame
   * at least three HTML pages
