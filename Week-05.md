@@ -18,5 +18,5 @@
   * Assignment For Tuesday: Post you and yr partner's name [here](https://github.com/IDMNYU/webDev_D_Spring2023/wiki/Week-06#discuss-sharif-response-sites)
   * If your class Github pages site is not live and linked [here](https://github.com/IDMNYU/webDev_D_Spring2023/wiki) by next class you will lose points on yr HW grade. I will be in touch re: current grade standing in the coming week. 
 
-Partners
+#### Sharif Response Sites:
 * Kevin & Jeeho
