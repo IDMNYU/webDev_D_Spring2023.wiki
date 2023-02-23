@@ -1,8 +1,14 @@
 #### Tuesday Feb 28
-* Discuss Sharif response sites
-* Responsive grids
-* CSS Animations
+* Discuss Sharif response sites:
+* CSS Grids
 
-#### Assignment
+##### Read either of the below texts in advance of Thursday's class
+* [Disney's 12 Principles of Animation](https://oldobjectsnewideas.com/_reading/Disney12Principles.pdf), 
+* Richard William's - [Bouncing Ball Tutorial](https://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
+
 #### Thursday March 2
-* CSS Animations
+Animating in the browser
+* css animations
+* hosting a p5 sketch on yr site
+
+##### Animation Response Sites:
