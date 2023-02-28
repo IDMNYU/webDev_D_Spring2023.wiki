@@ -20,5 +20,5 @@
 
 #### Sharif Response Sites:
 * [Kevin & Jeeho](https://kevinrhokr.github.io/page4.html)
-* Henry & Said
+* [Henry & Said](https://hpo2004.github.io/solmaz-sharif.html)
 * [Esmeralda Han & Franklin](https://pdbsy.github.io/presentation/wk05/code/index.html)
