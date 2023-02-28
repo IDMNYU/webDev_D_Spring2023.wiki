@@ -5,6 +5,7 @@
 ##### Assignment #4 Animation - Read either of the below texts in advance of Thursday's class
 * [Disney's 12 Principles of Animation](https://oldobjectsnewideas.com/_reading/Disney12Principles.pdf), 
 * Richard William's - [Bouncing Ball Tutorial](https://oldobjectsnewideas.com/_reading/richardWilliams.pdf)
+* Grid Garden - https://cssgridgarden.com/
   
 
 #### Thursday March 2
