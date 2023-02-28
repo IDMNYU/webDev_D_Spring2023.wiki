@@ -19,6 +19,6 @@
   * If your class Github pages site is not live and linked [here](https://github.com/IDMNYU/webDev_D_Spring2023/wiki) by Thursday March 2 you will lose points on yr HW grade. 
 
 #### Sharif Response Sites:
-* Kevin & Jeeho
+* [Kevin & Jeeho](https://kevinrhokr.github.io/page4.html)
 * Henry & Said
 * [Esmeralda Han & Franklin](https://pdbsy.github.io/presentation/wk05/code/index.html)
