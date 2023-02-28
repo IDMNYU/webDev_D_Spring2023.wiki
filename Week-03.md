@@ -28,3 +28,4 @@ About 1 hour and 45 minutes. Be prepared to make a website response to the "read
 * [Esme's Response](https://esmeraldahan.github.io/wk03/index.html)
 * [Franklin's Response](https://pdbsy.github.io/week03/week3.html)
 * [Said's Response](https://saidnassif03.github.io/week03/)
+* [Julien's Response](https://github.com/julien-bchr/julien-bchr.github.io/week3/berger.html)
