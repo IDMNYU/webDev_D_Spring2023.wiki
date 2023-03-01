@@ -1,6 +1,6 @@
 ##### Class participants: 
 * Patricia
-* [Julien](https://julien-bchr.github.io)
+* [Julien](https://julien-bchr.github.io/garde.html)
 * Francisco
 * [Esme](https://esmeraldahan.github.io/)
 * [Jeeho](https://jeehokim0602.github.io/)
