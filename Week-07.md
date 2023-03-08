@@ -7,6 +7,7 @@
 * research networked artworks for [yr next project](https://github.com/IDMNYU/webDev_D_Spring2023/tree/main/week07#---pair-programming-presentation-netart-project)
 
 ##### pairs:
+Tom & Sarva
 
 #### Thursday March 9
 * No class
