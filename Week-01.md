@@ -24,4 +24,4 @@
 * Lemon -[some funky title]()
 * sarva - [sarva.kom](https://sarvakom.github.io/)
 + Fraser - [site](https://fraser-lintott-nyu.github.io/)
-* Said - [site](https://saidnassif03.github.io/week02/)
+* Said - [https://saidnassif03.github.io/week01/)
