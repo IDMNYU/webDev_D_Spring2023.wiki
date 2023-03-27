@@ -3,3 +3,4 @@
 
 
 ##### Thursday April 20
+* Final project proposal presentations
