@@ -1,4 +1,4 @@
-#### Tuesday April 4
+#### Tuesday April 4 - Assignment#4 net.art DUE
 * net.art presentations
 
 ##### Thursday April 6
