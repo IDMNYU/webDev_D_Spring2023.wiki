@@ -7,7 +7,7 @@
 * research networked artworks for [yr next project](https://github.com/IDMNYU/webDev_D_Spring2023/tree/main/week07#---pair-programming-presentation-netart-project)
 
 ##### pairs:
-* Tom & Sarva - NASTY NETS.com
+* Tom & Sarva - MOUCHETTE.com
 
 * Henry & Said - INTO TIME. COM
 * Fraser & Lemon - PPLKPR
