@@ -1,7 +1,7 @@
 ##### Class participants: 
 * Patricia
 * [Julien](https://julien-bchr.github.io/garde.html)
-* [Francisco](http://lololol.lol/webdev/)
+* [Francisco](#)
 * [Esme](https://esmeraldahan.github.io/)
 * [Jeeho](https://jeehokim0602.github.io/)
 * [Sarva](https://sarvakom.github.io/)
