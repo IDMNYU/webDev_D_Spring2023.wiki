@@ -8,5 +8,5 @@
   * net art pairs!
 * Fraser & Lemon - [PPLKPR](https://pplkpr.com/)
 * Jeeho & Kevin - [THE REVOLVING INTERNET](https://therevolvinginternet.com/)
-* Francisco & Patricia - M9NDFUKC.0+99 by NETOCHKA NEZVANOVA
+* Francisco & Patricia - M9NDFUKC.0+99 (https://anthology.rhizome.org/m9ndfukc-0-99)
 * Wenzhe & Maddy [RMB City] https://anthology.rhizome.org/rmb-city
