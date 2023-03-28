@@ -5,3 +5,4 @@
 
 #### Thursday March 30
 * net.art studio
+  * net art pairs!
