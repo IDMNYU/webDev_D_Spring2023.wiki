@@ -8,4 +8,4 @@
   * net art pairs!
 * Fraser & Lemon - [PPLKPR](https://pplkpr.com/)
 * Jeeho & Kevin - [THE REVOLVING INTERNET](https://therevolvinginternet.com/)
-* Fransisco & Patricia - M9NDFUKC.0+99 by NETOCHKA NEZVANOVA
+* Francisco & Patricia - M9NDFUKC.0+99 by NETOCHKA NEZVANOVA
