@@ -9,7 +9,7 @@
 ##### pairs:
 Tom & Sarva
 * Henry & Said - INTO TIME. COM
-* Fraser & Lemon
+* Fraser & Lemon - PPLKPR
 
 #### Thursday March 9
 * No class
