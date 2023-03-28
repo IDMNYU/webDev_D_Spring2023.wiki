@@ -9,6 +9,7 @@
 ##### pairs:
 Tom & Sarva
 * Henry & Said - INTO TIME. COM
+* Fraser & Lemon
 
 #### Thursday March 9
 * No class
