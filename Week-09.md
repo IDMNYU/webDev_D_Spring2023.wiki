@@ -9,7 +9,7 @@
 * Fraser & Lemon - [PPLKPR](https://pplkpr.com/)
 * Jeeho & Kevin - [THE REVOLVING INTERNET](https://therevolvinginternet.com/)
 * Francisco & Patricia - M9NDFUKC.0+99 (https://anthology.rhizome.org/m9ndfukc-0-99)
-* Wenzhe & Maddy [RMB City] https://anthology.rhizome.org/rmb-city
+* Wenzhe & Maddy [RMB City] https://anthology.rhizome.org/rmb-city ([zwzniubi.github.io](https://github.com/zwzniubi/zwzniubi.github.io)/slide1.html
 * Tom & Sarva - [MOUCHETTE](https://anthology.rhizome.org/mouchette)
 * Henry & Said - [into_time .com](https://anthology.rhizome.org/intotime-com)
 * Esme & Franklin -[]()
