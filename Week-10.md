@@ -3,6 +3,7 @@
   * [Kevin & Jeeho](https://kevinrhokr.github.io/netArt/slides/netart.html)
   * Wenzhe & Maddy
   * [Henry & Said](https://hpo2004.github.io/slides/slide-deck-one.html)
+  * [Esme & Franklin](https://pdbsy.github.io/new/newPre%203/firstpage.html)
 
 ##### Thursday April 6
 * class site check in
