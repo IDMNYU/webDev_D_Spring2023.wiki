@@ -1,6 +1,7 @@
 #### Tuesday April 4 - Assignment#4 net.art DUE
 * net.art presentations:
   * [Kevin & Jeeho](https://kevinrhokr.github.io/netArt/slides/netart.html)
+  * Wenzhe & Maddy
 
 ##### Thursday April 6
 * class site check in
