@@ -4,6 +4,7 @@
   * Wenzhe & Maddy
   * [Henry & Said](https://hpo2004.github.io/slides/slide-deck-one.html)
   * [Esme & Franklin](https://pdbsy.github.io/new/newPre%203/firstpage.html)
+  * [Tom & Sarva](https://tomolina.github.io/PairProg2/)
 
 ##### Thursday April 6
 * class site check in
