@@ -1,7 +1,7 @@
 #### Tuesday April 4 - Assignment#4 net.art DUE
 * net.art presentations:
   * [Kevin & Jeeho](https://kevinrhokr.github.io/netArt/slides/netart.html)
-  * Wenzhe & Maddy(https://zwzniubi.github.io/slide1.html)
+  * [Wenzhe & Maddy](https://zwzniubi.github.io/slide1.html)
   * [Henry & Said](https://hpo2004.github.io/slides/slide-deck-one.html)
   * [Esme & Franklin](https://pdbsy.github.io/new/newPre%203/firstpage.html)
   * [Tom & Sarva](https://tomolina.github.io/PairProg2/)
