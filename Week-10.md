@@ -2,6 +2,7 @@
 * net.art presentations:
   * [Kevin & Jeeho](https://kevinrhokr.github.io/netArt/slides/netart.html)
   * Wenzhe & Maddy
+  * [Henry & Said](https://hpo2004.github.io/slides/slide-deck-one.html)
 
 ##### Thursday April 6
 * class site check in
