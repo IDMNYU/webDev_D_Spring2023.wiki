@@ -17,4 +17,5 @@
 ##### Assignment
   * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
   * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
-  * Work on your button code and come to class on Tuesday prepared to shar your work with the class
+  * using [native js](https://github.com/IDMNYU/webDev_D_Spring2023/tree/main/week10) + the style object to create an interaction in the DOM
+  * Work on your button code and come to class on Tuesday prepared to share your work with the class.
