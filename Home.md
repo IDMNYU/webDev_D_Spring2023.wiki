@@ -6,7 +6,7 @@
 * [Jeeho](https://jeehokim0602.github.io/)
 * [Sarva](https://sarvakom.github.io/)
 * Fraser
-* Tom
+* [Tom](https://tomolina.github.io/))
 * [Said](https://saidnassif03.github.io/)
 * Minh
 * [Henry](https://hpo2004.github.io/)
