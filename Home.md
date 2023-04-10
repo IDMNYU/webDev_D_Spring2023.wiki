@@ -15,4 +15,4 @@
 * Anshula
 * [Maddy](https://maddyscope.github.io/)
 * [Tianbo](https://pdbsy.github.io/index.html)
-* [Wenzhe]([zwzniubi.github.io](https://github.com/zwzniubi/zwzniubi.github.io)/webpage.html)
+* [Wenzhe](https://zwzniubi.github.io/webpage.html)
