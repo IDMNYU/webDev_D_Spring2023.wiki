@@ -5,7 +5,7 @@
 * [Esme](https://esmeraldahan.github.io/)
 * [Jeeho](https://jeehokim0602.github.io/)
 * [Sarva](https://sarvakom.github.io/)
-* Fraser
+* [Fraser](https://fraser-lintott-nyu.github.io/)
 * [Tom](https://tomolina.github.io/)
 * [Said](https://saidnassif03.github.io/)
 * Minh
