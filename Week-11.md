@@ -1,6 +1,7 @@
 #### Tuesday April 11 - 
-* the DOM
-* native javascript
+* discuss button assignments
+* intro to the medium is the message
+
 #### button assignments:
 * [Kevin & Jeeho](https://kevinrhokr.github.io/button_assignment/index.html)
 * [Henry](https://hpo2004.github.io/btn-assignment)
@@ -11,8 +12,11 @@
 * [Wenzhe](https://zwzniubi.github.io/button.html)
 
 ##### Assignment:
-Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work [here]() by the start of class. 
+Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class Thursday. 
 
 
 ##### Thursday April 13
-* 
+* Discuss McLuhan response sites
+  * site one
+  * two
+  * etc.
