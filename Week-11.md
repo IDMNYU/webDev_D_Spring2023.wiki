@@ -19,4 +19,5 @@ Using native Javascript - create a web site in response to [The Medium is the Ma
 ##### Thursday April 13
 * Discuss McLuhan response sites
   * [Kevin](https://kevinrhokr.github.io/massage/index.html)
+  * [Wenzhe](https://zwzniubi.github.io/hw6.html)
 
