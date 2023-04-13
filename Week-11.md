@@ -11,7 +11,7 @@
 * [Franklin](https://pdbsy.github.io/week09/index.html)
 * [Wenzhe](https://zwzniubi.github.io/button.html)
 * [Esme](https://esmeraldahan.github.io/wk11/index.html)
-* [Lemon](https://lefie.github.io./responses/week11/code2/index.html)
+
 
 ##### Assignment:
 Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class Thursday. 
@@ -24,3 +24,4 @@ Using native Javascript - create a web site in response to [The Medium is the Ma
   * [Sarva](https://sarvakom.github.io/massage.html)
   * [Esme](https://esmeraldahan.github.io/wk11-response/index.html)
   * [Henry](https://hpo2004.github.io/medium-massage.html)
+  * [Lemon](https://lefie.github.io./responses/week11/code2/index.html)
