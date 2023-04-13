@@ -21,4 +21,4 @@ Using native Javascript - create a web site in response to [The Medium is the Ma
   * [Kevin](https://kevinrhokr.github.io/massage/index.html)
   * [Wenzhe](https://zwzniubi.github.io/hw6.html)
   * [Sarva](https://sarvakom.github.io/massage.html)
-  * [Esme]](https://esmeraldahan.github.io/wk11-response/index.html)
+  * [Esme](https://esmeraldahan.github.io/wk11-response/index.html)
