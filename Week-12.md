@@ -11,3 +11,4 @@
 * [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit?usp=sharing)
 * [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
 * [Jeeho](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)
+* [Fraser](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing)
