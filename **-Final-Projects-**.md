@@ -10,7 +10,7 @@
 * [Said]
 * Minh
 * [Henry]
-* [Kevin]
+* [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p)
 * [Lemon](
 * [Anshula]
 * [Maddy](
