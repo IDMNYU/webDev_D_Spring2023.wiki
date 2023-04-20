@@ -3,7 +3,7 @@
 * [Julien
 * [Francisco
 * [Esme]
-* [Jeeho]
+* [Jeeho]  [Project proposal](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)
 * Sarva -- [project proposal](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing)
 * Fraser [project proposal](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing)
 * [Tom](
