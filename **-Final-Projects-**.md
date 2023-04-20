@@ -1,5 +1,5 @@
 ##### 
-* Patricia
+* Patricia -- [project proposal]
 * [Julien
 * [Francisco
 * [Esme]
