@@ -10,3 +10,4 @@
 * [Sarva](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing)
 * [Henry](https://docs.google.com/presentation/d/1DRMkL9W_0cWtc_EGeN6WBoElSDHE5OlAAPytvxy2hZY/edit?usp=sharing)
 * [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit?usp=sharing)
+* [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
