@@ -13,6 +13,6 @@
 * [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p)
 * [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
 * [Anshula]
-* [Maddy](
+* [Maddy]-- [project proposal](https://docs.google.com/presentation/d/1RvyEzNBrw2xDOo-o5zY2NwSktN7gnOCans1Zhy7hXXo/edit?usp=sharing)
 * [Tianbo]
 * [Wenzhe](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing)
