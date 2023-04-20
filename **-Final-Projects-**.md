@@ -12,7 +12,7 @@
 * [Henry](https://docs.google.com/presentation/d/1DRMkL9W_0cWtc_EGeN6WBoElSDHE5OlAAPytvxy2hZY/edit?usp=sharing)
 * [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p)
 * [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
-* [Anshula]
+* Anshula - [project proposal](https://docs.google.com/presentation/d/1zdTDWY02hbpVNW_tT4EN620iT3FkXl3iiC1BCCS2sBY/edit?usp=sharing)
 * [Maddy]-- [project proposal](https://docs.google.com/presentation/d/1RvyEzNBrw2xDOo-o5zY2NwSktN7gnOCans1Zhy7hXXo/edit?usp=sharing)
 * [Tianbo]
 * [Wenzhe](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing)
