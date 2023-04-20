@@ -4,7 +4,7 @@
 * [Francisco
 * [Esme]
 * [Jeeho]
-* Sarva
+* [Sarva](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing)
 * [Fraser]
 * [Tom](
 * [Said]
