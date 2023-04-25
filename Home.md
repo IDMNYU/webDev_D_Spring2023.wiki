@@ -12,7 +12,7 @@
 * [Henry](https://hpo2004.github.io/)
 * [Kevin](https://kevinrhokr.github.io/)
 * [Lemon](https://lefie.github.io./)
-* [Anshula])https://anshulasaha.github.io)
+* [Anshula](https://anshulasaha.github.io)
 * [Maddy](https://maddyscope.github.io/)
 * [Tianbo](https://pdbsy.github.io/index.html)
 * [Wenzhe](https://zwzniubi.github.io/webpage.html)
