@@ -1,5 +1,4 @@
 ##### Class participants: 
-* Patricia
 * [Julien](https://julien-bchr.github.io/garde.html)
 * [Francisco](https://franciscob-nyu.github.io/webdev/)
 * [Esme](https://esmeraldahan.github.io/)
@@ -8,7 +7,6 @@
 * [Fraser](https://fraser-lintott-nyu.github.io/)
 * [Tom](https://tomolina.github.io/)
 * [Said](https://saidnassif03.github.io/)
-* Minh
 * [Henry](https://hpo2004.github.io/)
 * [Kevin](https://kevinrhokr.github.io/)
 * [Lemon](https://lefie.github.io./)
