@@ -7,7 +7,6 @@
 * Fraser [project proposal](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing)
 * Tom
 * Said
-* Minh
 * [Henry](https://docs.google.com/presentation/d/1DRMkL9W_0cWtc_EGeN6WBoElSDHE5OlAAPytvxy2hZY/edit?usp=sharing)
 * [Kevin](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p)
 * [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
