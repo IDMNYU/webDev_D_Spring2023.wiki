@@ -13,4 +13,5 @@
 * Anshula - [project proposal](https://docs.google.com/presentation/d/1zdTDWY02hbpVNW_tT4EN620iT3FkXl3iiC1BCCS2sBY/edit?usp=sharing)
 * Maddy -- [project proposal](https://docs.google.com/presentation/d/1RvyEzNBrw2xDOo-o5zY2NwSktN7gnOCans1Zhy7hXXo/edit?usp=sharing)
 * Tianbo
-* Wenzhe -- [Project Proposal](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing) -- [Final Project](https://zwzniubi.github.io/startingpage.html)
+* Wenzhe -- [Project Proposal](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing) -- 
+*[Wenzhe](https://zwzniubi.github.io/startingpage.html)
