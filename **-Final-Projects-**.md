@@ -15,4 +15,4 @@
 * Tianbo
 * Wenzhe[Project Proposal](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing) 
  
-*Wenzhe[Final Project](https://zwzniubi.github.io/startingpage.html)
+* Wenzhe[Final Project](https://zwzniubi.github.io/startingpage.html)
