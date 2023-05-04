@@ -1,7 +1,7 @@
 ##### 
 * Julien
 * Francisco
-* Esme
+* Esme [project proposal](https://docs.google.com/presentation/d/1YkSb80kW32D_D9Pyw0yhTXlo_pOX77oTJQphkPE4LBo/edit?usp=sharing)[Project documentation](https://docs.google.com/document/d/1VyuYL10XGMKJmZnjuHFkpU10nNo5H9uQF-py25Doigw/edit?usp=sharing) [Version 2} (https://esmeraldahan.github.io//My%20Movie%20Gallery)/index.html)
 * Jeeho  [Project proposal](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)
 * Sarva -- [project proposal](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing)
 * Fraser [project proposal](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing)
