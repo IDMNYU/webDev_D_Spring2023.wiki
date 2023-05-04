@@ -1,6 +1,6 @@
 ##### 
 * Julien
-* Francisco
+* Francisco [project proposal](https://docs.google.com/presentation/d/134Bb61KQP565kukBZAXJbVyGmFvBlXWGaUMdbY_MB8E/edit?usp=sharing) | [proto](https://franciscob-nyu.github.io/webdev/finalproj-proto/)
 * Esme [project proposal](https://docs.google.com/presentation/d/1YkSb80kW32D_D9Pyw0yhTXlo_pOX77oTJQphkPE4LBo/edit?usp=sharing)   [project documentation](https://docs.google.com/document/d/1VyuYL10XGMKJmZnjuHFkpU10nNo5H9uQF-py25Doigw/edit?usp=sharing) [Version 2](https://esmeraldahan.github.io/My%20Movie%20Gallery/index.html)
 * Jeeho  [Project proposal](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)/[Final Prototype](https://jeehokim0602.github.io/final/index.html)/[FinalFinal](https://jeehokim0602.github.io/final_2/index)
 * Sarva -- [project proposal](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing), [documentation + versions](https://sarvakom.github.io/documentation.html), [final project](https://sarvakom.github.io/webkins.html)
