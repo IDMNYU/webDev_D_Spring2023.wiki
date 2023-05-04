@@ -12,7 +12,7 @@
 * [Lemon](https://github.com/Lefie/Connectopia/blob/main/README.md)
 * Anshula - [project proposal](https://docs.google.com/presentation/d/1zdTDWY02hbpVNW_tT4EN620iT3FkXl3iiC1BCCS2sBY/edit?usp=sharing)
 * Maddy -- [project proposal](https://docs.google.com/presentation/d/1RvyEzNBrw2xDOo-o5zY2NwSktN7gnOCans1Zhy7hXXo/edit?usp=sharing)
-* Tianbo
+* Tianbo[Final Project](https://pdbsy.github.io/final/index.html)
 * Wenzhe[Project Proposal](https://docs.google.com/presentation/d/18I2JgqEz228oY667vODVgRVR1FLEtUxSEXwUQsunlnk/edit?usp=sharing) 
 * Wenzhe[Final Project](https://zwzniubi.github.io/startingpage.html)
 * Wenzhe[Documentation Cite](https://zwzniubi.github.io/README.html)
