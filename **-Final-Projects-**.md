@@ -2,7 +2,7 @@
 * Julien
 * Francisco | [project proposal](https://docs.google.com/presentation/d/134Bb61KQP565kukBZAXJbVyGmFvBlXWGaUMdbY_MB8E/edit?usp=sharing) | [proto](https://franciscob-nyu.github.io/webdev/finalproj-proto/)
 * Esme [project proposal](https://docs.google.com/presentation/d/1YkSb80kW32D_D9Pyw0yhTXlo_pOX77oTJQphkPE4LBo/edit?usp=sharing)   [project documentation](https://docs.google.com/document/d/1VyuYL10XGMKJmZnjuHFkpU10nNo5H9uQF-py25Doigw/edit?usp=sharing) [Version 2](https://esmeraldahan.github.io/My%20Movie%20Gallery/index.html)
-* Jeeho  [Project proposal](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)/[Final Prototype](https://jeehokim0602.github.io/final/index.html)/[FinalFinal](https://jeehokim0602.github.io/final_2/index)
+* Jeeho  [Project proposal](https://docs.google.com/presentation/d/1cnbm-3MTjLJdClTMHF-V61eRyRBuFOtQZrNMTvSaTO4/edit?usp=sharing)/[Final Prototype](https://jeehokim0602.github.io/final/index.html)/[FinalFinal](https://jeehokim0602.github.io/final_2/index)/[project documentation](https://wp.nyu.edu/tandonschoolofengineering-jk6228webdev2023/2023/05/06/final-project-documentation/)
 * Sarva -- [project proposal](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing), [documentation + versions](https://sarvakom.github.io/documentation.html), [final project](https://sarvakom.github.io/webkins.html)
 * Fraser [project proposal](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing), [final site](https://fraser-lintott-nyu.github.io/FinalSite/index.html)
 * Tom
