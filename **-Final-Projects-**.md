@@ -9,7 +9,7 @@
 * Said
 * Henry - [Proposal](https://docs.google.com/presentation/d/1DRMkL9W_0cWtc_EGeN6WBoElSDHE5OlAAPytvxy2hZY/edit?usp=sharing), [Final Version](https://web-dev-final.vercel.app), [Documentation](https://web-dev-final.vercel.app/docs)
 * Kevin - [Project Proposal](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p),   [Project Documentation](https://docs.google.com/document/d/1qiFPUiYVzS_QI5jlU7FMRwsIuO3x_s2ziFiMvil4FM0/edit?usp=sharing),     [Version 1](https://kevinrhokr.github.io/final0/index.html),    [Version 2](https://kevinrhokr.github.io/final/index.html),     [Version 3](https://kevinrhokr.github.io/Final2/index.html), [FINAL VERSION](https://kevinrhokr.github.io/final3/index.html)
-* Lemon - [final project](https://lefie.github.io./Connectopia/)[doc](https://github.com/Lefie/Connectopia/blob/main/README.md)
+* Lemon - [final project](https://lefie.github.io./Connectopia/), docs [doc](https://github.com/Lefie/Connectopia/blob/main/README.md)
 * Anshula - [project proposal](https://docs.google.com/presentation/d/1zdTDWY02hbpVNW_tT4EN620iT3FkXl3iiC1BCCS2sBY/edit?usp=sharing)
 * Maddy -- [project proposal, ](https://docs.google.com/presentation/d/1RvyEzNBrw2xDOo-o5zY2NwSktN7gnOCans1Zhy7hXXo/edit?usp=sharing)[documentation, ](https://maddyscope.github.io/documentation/finaldocumentation.html)[finalversion](https://maddyscope.github.io/final%202/orchard.html)
 * [Tianbo](https://pdbsy.github.io/final/index.html)--[Documentation Cite](https://github.com/pdbsy/pdbsy.gitHub.io/blob/main/final/README.md)
