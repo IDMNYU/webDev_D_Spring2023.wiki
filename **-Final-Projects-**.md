@@ -6,7 +6,7 @@
 * Sarva -- [project proposal](https://docs.google.com/presentation/d/1cju2xMCyct4sIryu1m41CQ8smrvjKfKIv6CxeF0Me60/edit?usp=sharing), [documentation + versions](https://sarvakom.github.io/documentation.html), [final project](https://sarvakom.github.io/webkins.html)
 * Fraser [project proposal](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing), [final site](https://fraser-lintott-nyu.github.io/FinalSite/index.html)
 * Tom
-* Said(https://saidnassif03.github.io/The%20Final%20Project/)
+* Said: [final project](https://saidnassif03.github.io/The%20Final%20Project/)
 * Henry - [Proposal](https://docs.google.com/presentation/d/1DRMkL9W_0cWtc_EGeN6WBoElSDHE5OlAAPytvxy2hZY/edit?usp=sharing), [Final Version](https://web-dev-final.vercel.app), [Documentation](https://web-dev-final.vercel.app/docs)
 * Kevin - [Project Proposal](https://docs.google.com/presentation/d/1SV2qqNBaSfZPSjvxvApZGcIBW5GK1V28StG42FDc8AQ/edit#slide=id.p),   [Project Documentation](https://docs.google.com/document/d/1qiFPUiYVzS_QI5jlU7FMRwsIuO3x_s2ziFiMvil4FM0/edit?usp=sharing),     [Version 1](https://kevinrhokr.github.io/final0/index.html),    [Version 2](https://kevinrhokr.github.io/final/index.html),     [Version 3](https://kevinrhokr.github.io/Final2/index.html), [FINAL VERSION](https://kevinrhokr.github.io/final3/index.html)
 * Lemon - [final project](https://lefie.github.io./Connectopia/), docs [doc](https://github.com/Lefie/Connectopia/blob/main/README.md)
