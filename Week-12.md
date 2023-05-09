@@ -14,3 +14,4 @@
 * [Fraser](https://docs.google.com/presentation/d/1httjl3GybQQXRB_88jdSooH3nOi3acNjQwtz7gDP4Yw/edit?usp=sharing)
 * [Julien](https://julien-bchr.github.io/Final%20Project/final.html)
 * [Francisco](https://docs.google.com/presentation/d/134Bb61KQP565kukBZAXJbVyGmFvBlXWGaUMdbY_MB8E/edit?usp=sharing)
+* [Said](https://docs.google.com/presentation/d/1CPjS28PCFvJr8JDapVU5Xar6CovNKQyYvc3dlcceguY/edit#slide=id.g24150b4a91e_0_32)
