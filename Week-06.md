@@ -22,5 +22,5 @@ Animating in the browser
 * [Lemon's Response](https://lefie.github.io./responses/week6/code/index.html)
 * [Tom's Response](https://tomolina.github.io/Week06/index.html)
 * [Esme's Response](https:///esmeraldahan.github.io/wk06/index.html)
-* [Said's Response] (https://saidnassif03.github.io/week06/)
+* [Said's Response](https://saidnassif03.github.io/week06/)
 
