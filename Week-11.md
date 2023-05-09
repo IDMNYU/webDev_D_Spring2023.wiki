@@ -11,7 +11,7 @@
 * [Franklin](https://pdbsy.github.io/week09/index.html)
 * [Wenzhe](https://zwzniubi.github.io/button.html)
 * [Esme](https://esmeraldahan.github.io/wk11/index.html)
-* [Said[(https://saidnassif03.github.io/week11/)
+* [Said](https://saidnassif03.github.io/week11/)
 
 
 ##### Assignment:
